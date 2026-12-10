@@ -1,0 +1,12 @@
+# Quy tắc công ty: Tỷ lệ vàng φ = 1.61803 (khóa cứng)
+Áp dụng φ cho MỌI việc (web, game, thiết kế, nội dung, bố cục, số liệu):
+- Typography: cỡ chữ 10 → 16 → 26 → 42 → 68 → 110px; line-height ≈ 1.618.
+- Spacing: 6, 10, 16, 26, 42, 68, 110, 178px.
+- Layout: chia cột/vùng 61.8% / 38.2%; khung hình 1.618:1.
+- Màu/độ nhấn: diện tích chính/phụ 61.8/38.2.
+- Animation: 162, 262, 424, 686, 1110ms; easing tự nhiên.
+- Nội dung: ý chính ~61.8%, phần phụ ~38.2%.
+
+# Lõi code φ
+- Thang token nằm trong `:root` của `index.html` (`--phi`, `--f*`, `--s*`, `--t*`, `--phi-major`, `--phi-minor`). Code mới lấy số từ đây, không viết số tùy tiện.
+- Không ghi chữ nhắc quy tắc thiết kế lên trang.
