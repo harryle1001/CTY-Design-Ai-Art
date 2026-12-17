@@ -10,3 +10,8 @@
 # Lõi code φ
 - Thang token nằm trong `:root` của `index.html` (`--phi`, `--f*`, `--s*`, `--t*`, `--phi-major`, `--phi-minor`). Code mới lấy số từ đây, không viết số tùy tiện.
 - Không ghi chữ nhắc quy tắc thiết kế lên trang.
+
+# Tìm mã nguồn mở trước khi tự viết (anh chốt 17/12/2026, mọi phiên)
+For unfamiliar or complex features, research existing open-source projects on GitHub before implementing. Compare their approaches, architecture, licenses, and trade-offs. Choose the most suitable solution for the current project instead of reinventing the wheel.
+- Tính năng lạ/phức tạp: tìm 2–3 dự án GitHub, so cách làm, giấy phép (ưu tiên MIT/Apache/BSD), độ mới, số sao; chọn cái hợp nhất rồi mới viết.
+- Đọc mã trước khi cài/chép; nguồn đáng ngờ thì hỏi anh. Ghi nguồn + giấy phép trong commit/PR.
